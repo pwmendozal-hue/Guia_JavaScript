@@ -1,0 +1,103 @@
+:root {
+  --azul-principal: #00338d;
+  --azul-oscuro: #001f5b;
+  --verde-acento: #00b140;
+  --verde-hover: #008f33;
+}
+
+body {
+  background-color: #f0f4f8;
+}
+
+/* Barra superior con degradado azul a verde */
+.navbar {
+  background: linear-gradient(90deg, var(--azul-oscuro) 0%, var(--azul-principal) 65%, var(--verde-acento) 100%) !important;
+  border-bottom: 3px solid var(--verde-acento);
+}
+
+.navbar-brand {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+}
+
+/* Encabezado con acento corporativo */
+header {
+  background: linear-gradient(135deg, #ffffff 70%, #e6f7ed 100%) !important;
+  border-bottom: 3px solid var(--azul-principal) !important;
+}
+
+/* Títulos en Arial y negrita marcada */
+h1, h2, h3, h4, h5, h6,
+.card-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  color: var(--azul-principal);
+}
+
+/* Párrafos y listas en Times New Roman */
+p, li {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.05rem;
+}
+
+/* Tarjetas con borde lateral azul/verde */
+.card {
+  border: 1px solid #d9e2ec;
+  border-left: 5px solid var(--azul-principal);
+  border-radius: 6px;
+}
+
+.card:hover {
+  border-left-color: var(--verde-acento);
+}
+
+/* Botones principales en azul y hover en verde */
+.btn-dark {
+  background-color: var(--azul-principal);
+  border-color: var(--azul-principal);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+.btn-dark:hover {
+  background-color: var(--verde-acento);
+  border-color: var(--verde-acento);
+}
+
+.btn-outline-dark {
+  color: var(--azul-principal);
+  border-color: var(--azul-principal);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--verde-acento);
+  border-color: var(--verde-acento);
+  color: #ffffff;
+}
+
+/* Bloque de código */
+.codigo {
+  background-color: #0b192c;
+  color: #e2e8f0;
+  border-left: 4px solid var(--verde-acento);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 0;
+  overflow-x: auto;
+}
+
+/* Caja de resultado */
+.resultado {
+  background-color: #f4fbf7;
+  border: 1px solid #b7e4c7;
+  border-radius: 6px;
+  padding: 12px;
+  height: 100%;
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: #0f291e;
+}
